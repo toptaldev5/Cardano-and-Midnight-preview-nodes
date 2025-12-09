@@ -1,21 +1,44 @@
-# Cardano node data
+# Blockchain data directories
 data/
 logs/
+cardano-data/
+midnight-data/
+postgres-data/
+db-sync-data/
+ogmios-data/
 *.log
+
+# Midnight node docker (cloned separately)
+midnight-node-docker/
+
+# Sensitive files
+*.privatekey
+*.password
+node.key
+*.key
+*.pem
 
 # Docker
 .env
+.envrc.local
+docker-compose.override.yml
+
+# Node modules
+node_modules/
+package-lock.json
 
 # OS
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
 
 # IDE
 .vscode/
 .idea/
-*.swp
-*.swo
+*.code-workspace
 
 # Temporary files
 *.tmp
 *.temp
+*.bak

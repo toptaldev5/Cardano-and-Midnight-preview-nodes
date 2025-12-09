@@ -3,7 +3,7 @@ FROM ubuntu:22.04
 
 LABEL maintainer="Stephanie's Preview Node"
 LABEL name="cardano-preview-node"
-LABEL version="8.7.3"
+LABEL version="10.1.2"
 
 # Set the SHELL to bash with pipefail option
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
@@ -25,14 +25,14 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Set Cardano version
-ENV CARDANO_NODE_VERSION=8.7.3
+ENV CARDANO_NODE_VERSION=10.1.2
 
 # Download and install Cardano node binaries
 RUN mkdir -p /opt/cardano/bin && \
     cd /tmp && \
     wget https://github.com/IntersectMBO/cardano-node/releases/download/${CARDANO_NODE_VERSION}/cardano-node-${CARDANO_NODE_VERSION}-linux.tar.gz && \
     tar -xzf cardano-node-${CARDANO_NODE_VERSION}-linux.tar.gz && \
-    mv cardano-node cardano-cli /opt/cardano/bin/ && \
+    cp bin/cardano-node bin/cardano-cli /opt/cardano/bin/ && \
     chmod +x /opt/cardano/bin/* && \
     rm -rf /tmp/*
 
