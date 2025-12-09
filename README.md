@@ -16,8 +16,8 @@ A complete Midnight network validator node setup integrated with Cardano Preview
 
 ```bash
 # Clone this repository
-git clone https://github.com/YOUR-USERNAME/midnight-validator-node.git
-cd midnight-validator-node
+git clone https://github.com/Island-Ghost/Stephanies-Cardano-and-Midnight-preview-nodes.git
+cd Stephanies-Cardano-and-Midnight-preview-nodes
 
 # Clone the Midnight node docker setup
 git clone https://github.com/midnightntwrk/midnight-node-docker.git

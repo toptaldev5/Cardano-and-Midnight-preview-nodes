@@ -3,7 +3,7 @@
 ## One-Line Install
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/midnight-validator-node.git && cd midnight-validator-node && ./setup.sh
+git clone https://github.com/Island-Ghost/Stephanies-Cardano-and-Midnight-preview-nodes.git && cd Stephanies-Cardano-and-Midnight-preview-nodes && ./setup.sh
 ```
 
 ## Manual Setup (3 commands)
